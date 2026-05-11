@@ -1,0 +1,39 @@
+{
+  "name": "claude-skill-bootstrap",
+  "version": "0.1.0",
+  "description": "Scaffold a new Claude Code skill in 30 seconds — directory layout, SKILL.md frontmatter, optional helper script, and a smoke-test stub.",
+  "license": "MIT",
+  "author": "Ivan Mokan <ivan.mokan@imscout.org>",
+  "homepage": "https://github.com/MultiNavi/claude-skill-bootstrap",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MultiNavi/claude-skill-bootstrap.git"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "skill-scaffold",
+    "ai-agents",
+    "bun",
+    "cli",
+    "typescript"
+  ],
+  "type": "module",
+  "bin": {
+    "claude-skill": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "bun build src/cli.ts --outdir dist --target node && chmod +x dist/cli.js",
+    "test": "bun test",
+    "dev": "bun run src/cli.ts"
+  },
+  "engines": {
+    "node": ">=18",
+    "bun": ">=1.0"
+  }
+}
